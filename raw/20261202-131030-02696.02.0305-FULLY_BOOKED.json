@@ -1,0 +1,19 @@
+{
+  "id": "30ac81b8-3813-4611-8596-55b1cdd13be9",
+  "referenceNumber": "02696.02.0305",
+  "lastDayOfRental": "01.03.2027 00:00",
+  "hasViewingAppointments": false,
+  "queryViewingAppointments": false,
+  "viewingsFrom": "02.12.2026 00:00",
+  "rentalUnit": {
+    "referenceNumber": null,
+    "plz": "6005",
+    "ort": "Luzern",
+    "strasse": "Zihlmattweg 42",
+    "fullAddress": "Zihlmattweg 42, 6005 Luzern"
+  },
+  "viewingAppointments": [],
+  "hasLinkToTenantInformation": true,
+  "viewingBy": "TENANT",
+  "viewingState": "FULLY_BOOKED"
+}
