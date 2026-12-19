@@ -1,0 +1,19 @@
+{
+  "id": "042b9b96-03af-415b-8907-0c2efef10866",
+  "referenceNumber": "02696.01.0504",
+  "lastDayOfRental": "01.04.2027 00:00",
+  "hasViewingAppointments": false,
+  "queryViewingAppointments": false,
+  "viewingsFrom": "20.12.2026 00:00",
+  "rentalUnit": {
+    "referenceNumber": null,
+    "plz": "6005",
+    "ort": "Luzern",
+    "strasse": "Zihlmattweg 44",
+    "fullAddress": "Zihlmattweg 44, 6005 Luzern"
+  },
+  "viewingAppointments": [],
+  "hasLinkToTenantInformation": false,
+  "viewingBy": "TENANT",
+  "viewingState": "FULLY_BOOKED"
+}
